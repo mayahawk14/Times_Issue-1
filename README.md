@@ -10,7 +10,7 @@ In the chapter of the book, the author mentions how big businesses, corporations
 
 The template application I used has a purposefully janky look to it, which is why the visuals might seem a little low-res or odd-looking. I quite like it, though, so I'm now definitely open to reusing the template for later projects! 
 
-## [Check it out here!] (https://mayahawk14.github.io/Times_Issue-1/)
+## [Check it out here!](https://mayahawk14.github.io/Times_Issue-1/)
 
 ## License
 [MIT](https://github.com/jeremyoduber/EZM-Reader/blob/main/LICENSE)
